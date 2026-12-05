@@ -83,9 +83,10 @@ buttons, sleep schedule, per-cat weight tracking, and more.
 
 - **Safe:** only the WiFi chip's software changes. The mechanical controller and
   all its safety logic are separate and untouched.
-- **Undo:** see [docs/REVERT.md](docs/REVERT.md). Going back to the stock
-  Whisker firmware over WiFi is not supported by this tool, so treat the switch
-  as one-way unless you're set up to reflash by wire.
+- **Undo:** see [docs/REVERT.md](docs/REVERT.md). A WiFi restore-to-stock is
+  possible (`lib/restore_stock.py`) but **not guaranteed** — if the stock image
+  doesn't match your unit it won't boot and the ESP32 safely rolls back to
+  ESPHome. The guide covers that and how to recover.
 
 ## How it works
 
