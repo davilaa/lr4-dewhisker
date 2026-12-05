@@ -1,0 +1,13 @@
+dewhisker bundles and builds on these third-party components. Thanks to their
+authors.
+
+- whiskerless  (MIT) - Cody Bryant - https://github.com/SisyphusMD/whiskerless
+  Used for the Bluetooth re-provisioning step. Installed from PyPI by setup.sh.
+
+- esphome-litter-robot  (CC0 1.0 / public domain) - Joseph DiGiovanni -
+  https://codeberg.org/Joseph-DiGiovanni/esphome-litter-robot
+  The prebuilt ESPHome firmware image in firmware/ is a build of this project.
+
+- ESPHome (https://esphome.io) and Home Assistant (https://www.home-assistant.io)
+
+All other code in this repository is original and MIT-licensed (see LICENSE).

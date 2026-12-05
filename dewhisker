@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# One-command launcher. Runs the wizard inside the project's virtualenv as root.
+set -euo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PY="$DIR/.venv/bin/python"
+if [[ ! -x "$PY" ]]; then
+  echo "Not set up yet. Run:  ./setup.sh"; exit 1
+fi
+exec sudo "$PY" "$DIR/lib/wizard.py" "$@"
