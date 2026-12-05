@@ -1,9 +1,27 @@
-# dewhisker — un-cloud your Litter-Robot 4
+# lr4-esp32-dewhisker — flash ESPHome onto the Litter-Robot 4's **ESP32**, over WiFi
 
 Turn a **Whisker Litter-Robot 4** into a fully **local** smart device. This tool
-replaces the robot's WiFi firmware with the community [ESPHome](https://esphome.io)
-firmware, so it talks only to your own network / [Home Assistant](https://www.home-assistant.io)
-— **no manufacturer cloud, no account, no internet required.**
+replaces the firmware on the robot's **ESP32** WiFi chip with the community
+[ESPHome](https://esphome.io) firmware, so it talks only to your own network /
+[Home Assistant](https://www.home-assistant.io) — **no manufacturer cloud, no
+account, no internet required.**
+
+> ### This is not the same as the other "dewhisker"
+>
+> Other un-cloud / "dewhisker" tools (such as `whiskerless`, which this project
+> uses for one step) **do not change the firmware.** They re-point the **stock
+> Whisker firmware** at a local MQTT broker instead of Whisker's cloud. The chip
+> keeps running Whisker's own software and speaking Whisker's protocol — it's
+> just pointed at your server.
+>
+> **This tool actually overwrites the ESP32's firmware.** It wipes Whisker's
+> software off the chip and installs open-source **ESPHome** in its place, so the
+> Whisker stack is *gone* and the chip natively speaks the ESPHome / Home
+> Assistant protocol. And it performs that firmware flash **entirely over WiFi** —
+> every other way of replacing this firmware needs a wired ESP-Prog adapter and
+> soldering to the board. No wires, no soldering here.
+>
+> In short: **re-pointing the cloud (others) vs. replacing the firmware (this).**
 
 It does the whole thing **over WiFi, in one command.** No opening the unit, no
 wires, no soldering.
